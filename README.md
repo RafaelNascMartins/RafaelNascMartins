@@ -6,7 +6,6 @@
 
 Atualmente estou focado em desenvolver uma base sólida em **programação, estruturas de dados e análise de dados**, construindo exercícios e projetos enquanto evoluo no ecossistema Python.
 
-> *“The game was rigged from the start.”* — Fallout: New Vegas
 
 ---
 
